@@ -1,0 +1,108 @@
+<machines>
+  <machine1 id="m1" type="server" manufacturer="Dell">
+    <hardware>
+      <cpu>
+        <model>Intel Xeon E7</model>
+        <cores>24</cores>
+        <frequency unit="GHz">2.3</frequency>
+      </cpu>
+      <memory>
+        <total unit="GB">512.5</total>
+        <type>DDR4</type>
+        <modules>
+          <module id="mem1" size="128GB"/>
+          <module id="mem2" size="128GB"/>
+          <module id="mem3" size="128GB"/>
+          <module id="mem4" size="128GB"/>
+        </modules>
+      </memory>
+      <storage>
+        <disk id="disk1" type="SSD" capacity="2TB"/>
+        <disk id="disk2" type="SSD" capacity="2TB"/>
+        <disk id="disk3" type="HDD" capacity="4TB"/>
+      </storage>
+    </hardware>
+    <network>
+      <nic id="nic1" type="Ethernet" speed="10Gbps"/>
+      <nic id="nic2" type="Ethernet" speed="10Gbps"/>
+    </network>
+    <software>
+      <os>Ubuntu 22.04 LTS</os>
+      <services>
+        <service id="svc1">Web Server</service>
+        <service id="svc2">Database</service>
+        <service id="svc3">Monitoring</service>
+      </services>
+    </software>
+  </machine1>
+
+  <machine2 id="m2" type="workstation" manufacturer="HP">
+    <hardware>
+      <cpu>
+        <model>Intel Core i9</model>
+        <cores>16</cores>
+        <frequency unit="GHz">3.5</frequency>
+      </cpu>
+      <memory>
+        <total unit="GB">128</total>
+        <type>DDR5</type>
+        <modules>
+          <module id="mem1" size="32GB"/>
+          <module id="mem2" size="32GB"/>
+          <module id="mem3" size="32GB"/>
+          <module id="mem4" size="32GB"/>
+        </modules>
+      </memory>
+      <storage>
+        <disk id="disk1" type="SSD" capacity="1TB"/>
+        <disk id="disk2" type="HDD" capacity="2TB"/>
+      </storage>
+    </hardware>
+    <network>
+      <nic id="nic1" type="Ethernet" speed="1Gbps"/>
+    </network>
+    <software>
+      <os>Windows 11 Pro</os>
+      <services>
+        <service id="svc1">Development Tools</service>
+        <service id="svc2">Docker</service>
+      </services>
+    </software>
+  </machine2>
+
+  <machine3 id="m3" type="server" manufacturer="Lenovo">
+    <hardware>
+      <cpu>
+        <model>AMD EPYC 7702</model>
+        <cores>64</cores>
+        <frequency unit="GHz">2.25</frequency>
+      </cpu>
+      <memory>
+        <total unit="GB">1024</total>
+        <type>DDR4</type>
+        <modules>
+          <module id="mem1" size="256GB"/>
+          <module id="mem2" size="256GB"/>
+          <module id="mem3" size="256GB"/>
+          <module id="mem4" size="256GB"/>
+        </modules>
+      </memory>
+      <storage>
+        <disk id="disk1" type="SSD" capacity="4TB"/>
+        <disk id="disk2" type="SSD" capacity="4TB"/>
+      </storage>
+    </hardware>
+    <network>
+      <nic id="nic1" type="Ethernet" speed="25Gbps"/>
+      <nic id="nic2" type="Ethernet" speed="25Gbps"/>
+    </network>
+    <software>
+      <os>CentOS 8</os>
+      <services>
+        <service id="svc1">Web Server</service>
+        <service id="svc2">Database</service>
+        <service id="svc3">Backup</service>
+      </services>
+    </software>
+    </machine3>
+    </machines>
